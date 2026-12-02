@@ -176,8 +176,6 @@ If you find UAV-DDPG useful or relevant to your project and research, please kin
   		publisher={Springer}
 	}
 	
-## Stargazers over time
-
 ## Star History
 
 <a href="https://www.star-history.com/?repos=fangvv%2Fuav-ddpg&type=date&legend=top-left">
