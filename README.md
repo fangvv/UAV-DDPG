@@ -178,7 +178,15 @@ If you find UAV-DDPG useful or relevant to your project and research, please kin
 	
 ## Stargazers over time
 
-[![Stargazers over time](https://starchart.cc/fangvv/UAV-DDPG.svg)](https://starchart.cc/fangvv/UAV-DDPG)
+## Star History
+
+<a href="https://www.star-history.com/?repos=fangvv%2Fuav-ddpg&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fangvv/uav-ddpg&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fangvv/uav-ddpg&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fangvv/uav-ddpg&type=date&legend=top-left" />
+ </picture>
+</a>
 
 ## For more
 
