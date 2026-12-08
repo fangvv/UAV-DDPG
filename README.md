@@ -175,6 +175,7 @@ If you find UAV-DDPG useful or relevant to your project and research, please kin
   		number={4},
   		pages={2991--3006},
   		year={2021},
+  		doi={10.1007/s11276-021-02632-z},
   		publisher={Springer}
 	}
 	
