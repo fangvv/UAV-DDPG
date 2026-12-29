@@ -2,6 +2,8 @@
 
 [![GitHub](https://img.shields.io/badge/Project_Homepage-181717?logo=github)](https://github.com/fangvv/UAV-DDPG) — [https://github.com/fangvv/UAV-DDPG](https://github.com/fangvv/UAV-DDPG)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 ![UAV-assisted mobile edge computing: user equipments offload computation tasks to a hovering UAV while executing the rest locally](assets/uav_offloading.gif)
 
 This is the source code for our paper: **Computation Offloading Optimization for UAV-assisted Mobile Edge Computing: A Deep Deterministic Policy Gradient Approach**. A brief introduction of this work is as follows:

@@ -2,6 +2,7 @@ cff-version: "1.2.0"
 message: "If you use this code in your research, please cite the paper below."
 title: "UAV-DDPG"
 type: "software"
+license: "LicenseRef-MITNC-1.1"
 authors:
   - family-names: "Wang"
     given-names: "Yunpeng"
